@@ -7,7 +7,7 @@ Dataset: Manhattan Coffee Shop Violations
 Data file: manhattan_coffee_shop_violations.csv
 Data source: NYC Department of Health and Mental Hygiene,
     Restaurant Inspection Results via NYC Open Data
-App URL: 
+App URL: https://manhattan-coffee-shop-explorer-a4v9kunfnfzi87pd4fkwyw.streamlit.app/
 Description:
     This app lets users find Manhattan coffee shops by ZIP code and
     inspection grade, see their locations on a map, explore common
